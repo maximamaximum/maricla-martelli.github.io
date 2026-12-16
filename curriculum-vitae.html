@@ -85,6 +85,13 @@
     font:700 12px/1 "Lato","Segoe UI",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;
   }
   .btns a.primary{background:var(--blue);color:#fff}
+  .links{margin:17px 0 0;display:flex;flex-wrap:wrap;gap:9px}
+.links a{display:inline-block;padding:7px 14px;border:1px solid var(--blue);border-radius:3px;color:var(--blue);text-decoration:none;font-size:.85rem;font-weight:600;background:#fff}
+.links a.primary{background:var(--blue);color:#fff}
+.lang{position:absolute;top:30px;right:22px;display:flex;border:1px solid var(--blue);border-radius:3px;overflow:hidden}
+.lang button{font:inherit;font-size:.8rem;font-weight:700;padding:5px 11px;border:0;border-left:1px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
+.lang button:first-child{border-left:0}
+.lang button[aria-pressed="true"]{background:var(--blue);color:#fff}
   .portrait{
     width:126px;height:168px;flex:0 0 auto;
     background:#E7EBF0;
